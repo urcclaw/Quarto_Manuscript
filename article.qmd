@@ -1,0 +1,117 @@
+---
+title: "Authors-block Example"
+
+authors:
+  - name: John Doe
+    affiliations:
+      - ref: jdct
+    corresponding: true
+    email: john.doe@jdct.edu
+    orcid: 0000-1111-2222-3333
+    equal-contributor: true
+  - name: John Roe
+    affiliations:
+      - ref: jdct
+    orcid: 0000-3333-2222-1111
+  - name: Jane Roe
+    affiliations:
+      - ref: jdct
+      - ref: iot
+    orcid: 0000-2222-1111-3333
+    equal-contributor: true
+
+affiliations:
+  - id: jdct
+    name: John Doe Center for Technology, John Doe University, Doetown, Germany.
+  - id: iot
+    name: Institute of Technology, John Doe University, Doetown, Germany.
+
+filters:
+  - authors-block
+bibliography: references.bib
+---
+
+```{r}
+#| label: load-pkgs
+#| include: false
+library(tidyverse)
+library(medicaldata)
+library(gtsummary)
+```
+
+# ABSTRACT
+
+**BACKGROUND:** Preliminary research suggests that rectally administered nonsteroidal antiinflammatory drugs may reduce the incidence of pancreatitis after endoscopic retrograde cholangiopancreatography (ERCP).
+
+**METHODS:** In this multicenter, randomized, placebo-controlled, double-blind clinical trial, we assigned patients at elevated risk for post-ERCP pancreatitis to receive a single dose of rectal indomethacin or placebo immediately after ERCP. Patients were determined to be at high risk on the basis of validated patient- and procedure-related risk factors. The primary outcome was post-ERCP pancreatitis, which was defined as new upper abdominal pain, an elevation in pancreatic enzymes to at least three times the upper limit of the normal range 24 hours after the procedure, and hospitalization for at least 2 nights.
+
+**RESULTS:** A total of 602 patients were enrolled and completed follow-up. The majority of patients (82%) had a clinical suspicion of sphincter of Oddi dysfunction. Post-ERCP pancreatitis developed in 27 of 295 patients (9.2%) in the indomethacin group and in 52 of 307 patients (16.9%) in the placebo group (P=0.005). Moderate-to-severe pancreatitis developed in 13 patients (4.4%) in the indomethacin group and in 27 patients (8.8%) in the placebo group (P=0.03).
+
+**CONCLUSIONS:** Among patients at high risk for post-ERCP pancreatitis, rectal indomethacin significantly reduced the incidence of the condition. (Funded by the National Institutes of Health; ClinicalTrials.gov number, NCT00820612. opens in new tab.)
+
+**Keywords:** Hyperthermia, Radiation Therapy, Non-Small Cell Lung Cancer
+
+# บทคัดย่อ
+
+**ภูมิหลัง:** Hyperthermia เป็นเทคนิคการรักษาที่เกี่ยวข้องกับการเพิ่มอุณหภูมิของก้อนมะเร็ง เพื่อช่วยทำลายและฆ่าเซลล์มะเร็งโดยไม่ทำอันตรายต่อเนื้อเยื่อปกติ มักใช้ร่วมกับการรักษามะเร็งอื่น ๆ เช่น การฉายแสงหรือเคมีบำบัด อย่างไรก็ตามประสิทธิผลของการรักษาเสริมด้วย Hyperthermia ขึ้นอยู่กับหลายปัจจัยและต้องใช้วิธีการที่เหมาะสมเพื่อให้ได้ประสิทธิผลในการรักษา
+
+**วัตถุประสงค์:** ทบทวนวรรณกรรมอย่างเป็นระบบเพื่อเปรียบเทียบผลการรักษาผู้ป่วยมะเร็งปอดชนิดไม่ใช่เซลล์ขนาดเล็ก ระหว่างการรักษาด้วยการฉายรังสีร่วมกับการได้รับความร้อนเสริมเปรียบเทียบกับการรักษาด้วยการฉายรังสีอย่างเดียว วิธีการ: การสืบค้นข้อมูลจากฐานข้อมูล MEDLINE ผ่าน PubMed และ The Cochrane Central Register of Controlled Trials (CENTRAL) ได้ 42 การศึกษา และถูกคัดออก 39 การศึกษา เช่น เป็นการศึกษาการรักษาด้วยเคมีบำบัด และเป็นการรักษาโดยไม่มีกลุ่มเปรียบเทียบ เอกสารรายงานการศึกษาที่ผ่านเกณฑ์การคัดเลือกและสังเคราะห์ข้อมูลด้วยกระบวนการ Meta analysis ประเมินผลด้วยโปรแกรม Reference Manager (RevMan)
+
+**ผล:** มีจำนวนรายงานการวิจัย 3 เรื่อง เป็นผู้ป่วยมะเร็งปอดชนิดไม่ใช่เซลล์ขนาดเล็กจำนวน 155 ราย แบ่งออกเป็น กลุ่มที่ได้รับการรักษาด้วยการฉายรังสีร่วมกับการได้รับความร้อนเสริม (RT+HT) จำนวน 72 ราย และกลุ่มที่ได้รับการรักษาด้วยการฉายรังสีอย่างเดียวจำนวน 83 ราย พบว่า การรักษาด้วยการฉายรังสีร่วมกับการได้รับความร้อนเสริมส่งผลให้เพิ่มระยะเวลาอัตราการรอดชีพปลอดโรคลุกลามเพิ่มขึ้นในระยะเวลา 1 ปี 1-year progression-free survival (1-y PFS) อย่างมีนัยสำคัญทางสถิติเมื่อเทียบกับการรักษาด้วยการฉายรังสีอย่างเดียว อัตราส่วนอันตราย hazard ratio (HR) เท่ากับ 0.53 (95% CI 0.35, 0.81, p = 0.003) รวมถึงอาจส่งผลให้การตอบสนอง complete response (CR) เพิ่มขึ้น อัตราส่วนความเสี่ยง Risk Ratio (RR) เท่ากับ 4.43 (95% CI 1.13, 16.74; p = 0.03) เมื่อเทียบกับกลุ่มได้รับการรักษาด้วยการฉายรังสีอย่างเดียว (RT) อย่างไรก็ตามทั้งอัตราการรอดชีพโดยรวมในระยะเวลา 1 ปี 1-year overall survival (1-y OS) กลุ่มที่ได้รับการรักษาด้วยการฉายรังสีร่วมกับการได้รับความร้อนเสริมและกลุ่มที่ได้รับการรักษาด้วยการฉายรังสีอย่างเดียวไม่แตกต่างกัน อัตราส่วนอันตราย (HR) เท่ากับ 0.71 (95% CI 0.44, 1.16, p = 0.18) และการตอบสนองบางส่วน partial response (PR) อัตราส่วนความเสี่ยง (RR) เท่ากับ 1.01 (95% CI 0.54, 1.35; p = 0.94)
+
+**สรุป:** ด้วยข้อจำกัดของการศึกษา การรักษามะเร็งปอดชนิดไม่ใช่เซลล์ขนาดเล็กในผู้ป่วยระยะลุกลาม ด้วยรังสีรักษาร่วมกับการให้ความร้อนมีผลช่วยเพิ่มระยะเวลาอัตราการรอดชีพปลอดโรคลุกลามเพิ่มขึ้นในระยะเวลา 1 ปี (1-y PFS) และการตอบสนอง (CR)
+
+**คำสำคัญ:** การให้ความร้อนเสริม, การรักษาด้วยการฉายรังสี, มะเร็งปอดชนิดไม่ใช่เซลล์ขนาดเล็ก
+
+# บทนำ (Introduction)
+
+การทำการวิจัย [@addeo2021] This dataset contains a subset of the fuel economy data from the EPA.
+
+# วัตถุและวิธีการ (Materials and Methods)
+
+DKO [@addeo2021] \# \# ผล (Result) Baseline characteristics were similar in the two study groups (@tbl-characteristics-baseline). Notably, of patients had a clinical suspicion of sphincter of Oddi dysfunction.
+
+```{r}
+#| label: tbl-characteristics-baseline
+#| tbl-cap: Characteristics of the Patients at Baseline.
+
+library(gtsummary)
+library(flextable)  # ← Don't forget to load flextable!
+
+tbl_summary(
+  indo_rct,
+  include = c("age", "gender", "sod", "pep", "recpanc", "difcan", "precut", "paninj", "psphinc", "acinar", "bsphinc", "amp", "pdstent", "train"),
+  by = rx,
+  missing = "no",
+  statistic = list(
+    all_continuous() ~ "{mean} ({sd})",
+    all_categorical() ~ "{n} ({p}%)"
+  )
+) |>
+  add_n() |>
+  add_p() |>
+  modify_header(label = "**Variable**") |>
+  modify_table_styling(columns = label, text_format = "bold") |>
+  as_flex_table()  # ← Converts to flextable object
+```
+
+### Heterogeneity in Treatment Effects
+
+The relative benefit of indomethacin did not vary significantly according to patients' pretreatment risk score, although the absolute risk reduction varied from an NNT of 21 for those with a risk score of 1 (one major or two minor inclusion criteria) to an NNT of 6 for those with a risk score of 5 (e.g., four major and two minor inclusion criteria) (@fig-heterogeneity).
+
+![Analysis of the Heterogeneity in Treatment Effects.](images/clipboard-2828008318.png){#fig-heterogeneity}
+
+## Exploratory Subgroup Analyses
+
+The beneficial effect of indomethacin on the primary outcome was also consistent across the other prespecified and post hoc secondary subgroups (@fig-exploratory-subgroup). In particular, indomethacin appeared to be protective regardless of whether patients had undergone pancreatic stenting or had a clinical suspicion of sphincter of Oddi dysfunction; indomethacin was also protective in all three subtypes of sphincter of Oddi dysfunction and in the two study sites enrolling the largest number of patients.
+
+![Exploratory Subgroup Analyses](images/clipboard-1822931444.png){#fig-exploratory-subgroup}
+
+# วิจารณ์ (Discussion)
+
+# สรุป (Conclusion)
+
+# References
+
+::: {#refs}
+:::

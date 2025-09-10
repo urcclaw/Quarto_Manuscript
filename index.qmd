@@ -1,0 +1,34 @@
+---
+format:
+  html:
+    comments:
+      hypothesis: true
+  docx:
+    title: "ปัจจัยที่มีผลต่อระดับภูมิคุ้มกันในผู้ป่วยมะเร็งที่ได้รับวัคซีนป้องกันโควิด 19 : การทบทวนวรรณกรรมอย่างเป็นระบบ"
+    subtitle: "Factors Affecting Immune Response in Cancer Patients Vaccinated Against COVID-19: A systematic review"
+    date: today
+    date-format: YYYY-MM-DD
+    author: 
+        - "Andrew P. Wheeler, PhD"
+        - "                                                                                          "
+
+    toc: true
+    toc-depth: 2
+    reference-doc: Template.docx
+    bibliography: references.bib
+    csl: vancouver-superscript.csl
+    execute:
+        cache: false
+
+execute:
+  eval: true
+  echo: false
+  warning: false
+---
+
+# Introduction Section
+
+ทดสอบ [@`inthwngs2022]
+
+::: {#refs}
+:::

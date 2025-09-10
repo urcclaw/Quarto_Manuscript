@@ -1,0 +1,32 @@
+project:
+  type: manuscript
+
+manuscript:
+  article: article.qmd
+
+format:
+  html:
+    comments:
+      hypothesis: true
+  docx: 
+    toc: false
+    toc-depth: 2
+    reference-doc: Template.docx
+    bibliography: references.bib
+    csl: vancouver-superscript.csl
+    execute:
+        cache: false
+
+execute:
+  eval: true
+  echo: false
+  warning: false
+  jats: default
+
+  # (other formats)
+  pdf: default
+
+  freeze: true
+
+
+
